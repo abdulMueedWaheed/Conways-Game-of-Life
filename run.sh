@@ -1,0 +1,3 @@
+make
+SDL_VIDEODRIVER=x11
+./CGoL
