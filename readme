@@ -1,0 +1,46 @@
+# Conway's Game of Life (SDL2)
+
+A simple implementation of **Conway’s Game of Life** written in **C** using **SDL2** for rendering.
+
+## 🧩 Features
+
+* Interactive grid where you can toggle cells alive/dead.
+* Press **Shift** and move the mouse to draw white (alive) cells. (It won't draw if game is in simulation mode.)
+* Press **Ctrl** and move the mouse to erase (black) cells.
+* Press **Space** to start or pause the simulation.
+* Press **c** to clear the grid.
+* Grid updates every frame following Conway’s rules.
+
+## 🛠️ Requirements
+
+* SDL2 library installed
+  On Fedora / Ubuntu:
+
+  ```bash
+  sudo dnf install SDL2-devel
+  # or
+  sudo apt install libsdl2-dev
+  ```
+
+## ⚙️ Build Instructions
+
+Compile using GCC:
+
+```bash
+gcc main.c -lSDL2 -o game
+```
+
+Run the program:
+
+```bash
+./game
+```
+
+## 🧠 About Conway’s Game of Life
+
+This is a zero-player game devised by mathematician **John Conway**.
+It evolves based on four simple rules of cell birth and death, creating complex emergent patterns.
+
+## 📜 License
+
+This project is released under the MIT License.
