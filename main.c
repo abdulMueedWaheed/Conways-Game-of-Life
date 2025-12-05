@@ -4,7 +4,7 @@
 
 #define WIDTH 960
 #define HEIGHT 960
-#define SQUARE 24
+#define SQUARE 6
 
 #define ROWS WIDTH/SQUARE
 #define COLUMNS HEIGHT/SQUARE
@@ -193,7 +193,9 @@ void checkNextLife(int rowIndex, int colIndex) {
     if (alive) {
         if (aliveNeighbours < 2 || aliveNeighbours > 3)
             next = false;
-    } else {
+    }
+    
+    else {
         if (aliveNeighbours == 3)
             next = true;
     }
